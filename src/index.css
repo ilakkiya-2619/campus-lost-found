@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    --background: 270 20% 98%;
+    --foreground: 270 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 270 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 30% 10%;
+
+    --primary: 286 85% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 30% 94%;
+    --secondary-foreground: 286 85% 32%;
+
+    --muted: 270 15% 93%;
+    --muted-foreground: 270 10% 45%;
+
+    --accent: 286 60% 92%;
+    --accent-foreground: 286 85% 28%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 15% 88%;
+    --input: 270 15% 88%;
+    --ring: 286 85% 32%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 286 85% 32%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 286 90% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 286 70% 40%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 286 60% 45%;
+    --sidebar-ring: 286 90% 60%;
+
+    /* Custom tokens */
+    --primary-glow: 286 70% 45%;
+    --gradient-primary: linear-gradient(135deg, hsl(286 85% 32%), hsl(286 70% 45%));
+    --gradient-hero: linear-gradient(135deg, hsl(286 85% 28%), hsl(286 70% 50%), hsl(270 60% 55%));
+    --shadow-primary: 0 4px 20px -4px hsl(286 85% 32% / 0.35);
+    --shadow-card: 0 2px 12px -2px hsl(270 20% 50% / 0.08);
+    --shadow-card-hover: 0 8px 30px -4px hsl(286 85% 32% / 0.15);
+
+    /* Status colors */
+    --status-pending: 45 93% 47%;
+    --status-match: 142 71% 45%;
+    --status-returned: 217 91% 60%;
+    --status-closed: 0 0% 30%;
+    --status-archived: 286 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+}
